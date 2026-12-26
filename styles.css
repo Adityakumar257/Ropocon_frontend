@@ -728,7 +728,12 @@ body{
 @media(max-width:900px){
   .cinematic-video,.chapter-video,.timeline-stage video{display:none}
   .cinematic-hero{background:#1F2628 url("assets/v1-poster.jpg") center/cover}
-  .intro-section.cinematic-chapter{background:#1F2628 url("assets/v2-poster.jpg") center/cover}
+  .intro-section.cinematic-chapter{
+    background:
+      linear-gradient(90deg,rgba(12,20,25,.88),rgba(12,20,25,.72)),
+      linear-gradient(0deg,rgba(12,20,25,.68),rgba(12,20,25,.30)),
+      #1F2628 url("assets/v2-poster.jpg") center/cover;
+  }
   .who-section.cinematic-chapter{background:#1F2628 url("assets/v3-poster.jpg") center/cover}
   .responsibility-section{background:#1F2628 url("assets/v4-poster.jpg") center/cover}
   .closing-cinematic{background:#1F2628 url("assets/v5-poster.jpg") center/cover}
